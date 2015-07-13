@@ -1,5 +1,3 @@
-# Store Interface for MinDB
-
 **Store Interface** is AWESOME idea of MinDB which makes MinDB can run and store the data in *any* JavaScript platforms.
 
 MinDB provides two store interface by default including `min.localStore` and `min.memStore`.  
